@@ -21,3 +21,18 @@ Welcome to the Petal wiki!
 
 
 ***
+
+2/21/2016
+**Current:**
+* Able to authenticate a user
+* Able to look through events, create an event and view a list of liked events. All backed up in SQL DB.
+
+** Next Steps **
+These is the progression I am working on for adding images to the app
+* Load an image from the web and place on the event card - may have to queue up a list of events so they load smoothly.
+* Load images based on the title.
+* Allow user to select an image based on the title when creating the event.
+
+**Long Term**
+* Add in dates, times and other fields into the event.
+* Geolocate user
