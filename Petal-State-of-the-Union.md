@@ -2,7 +2,7 @@ Welcome to the Petal wiki!
 
 2/26/2016
 
-** Current & Next Steps: **
+**Current & Next Steps:**
 * The choose events pages are fully styled & look great.
 * - A random background image is loaded for the choose events page - it would be good if the user chose this image in the create events section.
 * Create events page has all of the fields added for it. Including the google places autocomplete widget for the address.
@@ -11,7 +11,7 @@ Welcome to the Petal wiki!
 * Liked Events page - a click listener has been implemented that will launch an events details page.
 * The events details activity will need to be created. If the user created that event, then they should be able to delete it here
 
-** Next Steps **
+**Next Steps**
 * Tie up all of these many loose ends listed above.
 * Geolocate the user.
 * run the events query based on their location to nearby events.
@@ -26,7 +26,7 @@ Welcome to the Petal wiki!
 * Able to authenticate a user
 * Able to look through events, create an event and view a list of liked events. All backed up in SQL DB.
 
-** Next Steps **
+**Next Steps**
 These is the progression I am working on for adding images to the app
 * Load an image from the web and place on the event card - may have to queue up a list of events so they load smoothly.
 * Load images based on the title.
