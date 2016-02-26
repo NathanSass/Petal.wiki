@@ -10,7 +10,7 @@ Welcome to the Petal wiki!
     * A new field will be added to the events, which is their latLong position.
 * **Liked Events:**
     * A click listener has been implemented that will launch an events details page.
-* **Event Details: **
+* **Event Details:**
     * The events details activity will need to be created.
     * If the user created that event, they should be able to delete it here.
 
