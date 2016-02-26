@@ -5,11 +5,14 @@ Welcome to the Petal wiki!
 **Current & Next Steps:**
 * The choose events pages are fully styled & look great.
 * A random background image is loaded for the choose events page - it would be good if the user chose this image in the create events section.
-* Create events page has all of the fields added for it. Including the google places autocomplete widget for the address.
+* **Create Events** page has all of the fields added for it. Including the google places autocomplete widget for the address.
     * All of these fields need to be hooked up to the data model, sent to the database, then displayed in the choose events page instead of placeholder text.
-* - A new field will be added to the events, which is their latLong position.
-* Liked Events page - a click listener has been implemented that will launch an events details page.
-* The events details activity will need to be created. If the user created that event, then they should be able to delete it here
+    * A new field will be added to the events, which is their latLong position.
+* **Liked Events:**
+    * A click listener has been implemented that will launch an events details page.
+* **Event Details: **
+    * The events details activity will need to be created.
+    * If the user created that event, they should be able to delete it here.
 
 **Next Steps**
 * Tie up all of these many loose ends listed above.
