@@ -4,7 +4,7 @@ Welcome to the Petal wiki!
 
 **Current & Next Steps:**
 * The choose events pages are fully styled & look great.
-* - A random background image is loaded for the choose events page - it would be good if the user chose this image in the create events section.
+** A random background image is loaded for the choose events page - it would be good if the user chose this image in the create events section.
 * Create events page has all of the fields added for it. Including the google places autocomplete widget for the address.
 * - All of these fields need to be hooked up to the data model, sent to the database, then displayed in the choose events page instead of placeholder text.
 * - A new field will be added to the events, which is their latLong position.
